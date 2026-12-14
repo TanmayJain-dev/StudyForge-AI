@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -19,6 +20,7 @@ export default function RootLayout({
         <Navbar />
         {children}
         <Footer />
+        <Script src="https://tjstats.vercel.app/sdk.js" data-site="studyforge" strategy="afterInteractive" />
       </body>
     </html>
   );
